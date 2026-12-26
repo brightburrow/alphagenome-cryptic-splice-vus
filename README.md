@@ -1,7 +1,7 @@
 # Calibrated AlphaGenome 2 Prioritization of 21 Never-Assayed Cryptic-Splice & ASO-Amenable Pseudoexon VUS
 
 **BrightBurrow Labs** · [brightburrowlabs.com](https://brightburrowlabs.com) · `research@brightburrowlabs.com`  
-**Zenodo Concept DOI (all versions):** [10.5281/zenodo.25668296](https://doi.org/10.5281/zenodo.25668296) · **v1.0.0 DOI:** [10.5281/zenodo.25668297](https://doi.org/10.5281/zenodo.25668297) · **GitHub:** [brightburrow/alphagenome-cryptic-splice-vus](https://github.com/brightburrow/alphagenome-cryptic-splice-vus)
+**Zenodo Concept DOI (all versions):** [10.5281/zenodo.25668296](https://doi.org/10.5281/zenodo.25668296) · **GitHub:** [brightburrow/alphagenome-cryptic-splice-vus](https://github.com/brightburrow/alphagenome-cryptic-splice-vus)
 
 > [!IMPORTANT]
 > **Non-Commercial Research Use Only & Clinical Safety Notice:** AlphaGenome (`alphagenome` Python SDK v2) and AlphaGenome Atlas AVI outputs in this repository are strictly for **non-commercial research use only** ([AlphaGenome Terms](https://alphagenome.google/terms); not for training competing ML models; [GENCODE / EMBL-EBI Terms](https://www.ebi.ac.uk/about/terms-of-use)). All predictions represent **computational molecular splicing and transcript hypotheses prioritized for experimental wet-lab validation**—not medical advice, clinical diagnosis, or diagnostic claims. Every variant requires experimental RNA validation (minigene or patient-derived RT-PCR) and formal clinical curation before clinical interpretation.

@@ -80,6 +80,7 @@ Run the self-contained verification pipeline (requires `uv` or Python 3.11+ with
 
 ## Repository Structure
 
+- `dossiers/` — Hosted 1-page per-gene and per-audience bench validation dossiers ([dossiers/README.md](dossiers/README.md)).
 - `data/` — Frozen calibration scores (`calibration_scored_merged.parquet`), summary tables, attrition funnel (`attrition_funnel.json`), 21-variant shortlist (`vetted_shortlist_21.tsv`), full bench-ready specs (`bench_validation_specs_21.json`), 27 mutant-allele ASO oligos (`aso_oligo_targets_9.tsv`), GTEx v10/v8 + LCL routing (`gtex_v10_v8_genes.tsv`, `gtex_lcl_routing.tsv`), compact GRCh38 local verification windows (`shortlist_21_local_ref_windows.json`), and frozen crown-jewel track slices (`fig3_crown_jewel_tracks.json`).
 - `scripts/` — Offline verification and figure-generation scripts (`recompute_calibration.py`, `verify_shortlist_integrity.py`, `generate_figures.py`).
 - `figures/` — White-background 300 DPI PNG and vector PDF figures.

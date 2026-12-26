@@ -1,0 +1,1 @@
+Notified user at 2026-12-26T18:32:19.516272+00:00: AlphaGenome outputs are for non-commercial research use only (https://alphagenome.google/terms; not for training other ML models; GENCODE: https://www.ebi.ac.uk/about/terms-of-use). Strict molecular/functional framing only.

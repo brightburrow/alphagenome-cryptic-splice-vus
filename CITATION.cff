@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Calibrated AlphaGenome 2 Prioritization of 21 Never-Assayed Cryptic-Splice and ASO-Amenable Pseudoexon VUS Across 20 Actionable Rare Disease and Hereditary Cancer Genes"
+message: "If you use these calibration benchmarks, prioritized variants, or bench-ready validation specifications, please cite this work."
+type: dataset
+authors:
+  - name: "BrightBurrow Labs"
+    website: "https://brightburrowlabs.com"
+    email: "research@brightburrowlabs.com"
+url: "https://brightburrowlabs.com"
+license: MIT
+date-released: "2026-12-26"
+version: "1.0.0"
+keywords:
+  - AlphaGenome
+  - cryptic splicing
+  - pseudoexon
+  - antisense oligonucleotide
+  - ClinVar VUS
+  - translational genomics
+  - hereditary cancer
+  - rare Mendelian disease

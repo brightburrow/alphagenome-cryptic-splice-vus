@@ -1,0 +1,668 @@
+{
+  "MaveDB_SGE_ALL_NONCANON": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 1.988081181050347,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.8135593220338984,
+      "thr_2pct_fpr": 1.2145777344713675,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8898305084745762
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.714536964894341,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.7203389830508474,
+      "thr_2pct_fpr": 0.2198343724022375,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8220338983050848
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.5536690354357229,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.7372881355932204,
+      "thr_2pct_fpr": 0.25393661856751304,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8813559322033898
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 5.003906250001,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.8050847457627118,
+      "thr_2pct_fpr": 4.343750000001,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8728813559322034
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.03040814399819238,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.23728813559322035,
+      "thr_2pct_fpr": 0.02413797378640039,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.3305084745762712
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 24.12702778204105,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.6864406779661016,
+      "thr_2pct_fpr": 22.36941944116151,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8050847457627118
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.5024271607408987,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.7966101694915254,
+      "thr_2pct_fpr": 0.31921464204888206,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8728813559322034
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.6359007358561025,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.635593220338983,
+      "thr_2pct_fpr": 0.4923669397840963,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.8050847457627118
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.509451150895165,
+      "emp_fpr_1pct": 0.007380073800738007,
+      "rec_1pct_fpr": 0.6610169491525424,
+      "thr_2pct_fpr": 0.42531338334183555,
+      "emp_fpr_2pct": 0.01845018450184502,
+      "rec_2pct_fpr": 0.847457627118644
+    }
+  },
+  "MaveDB_SGE_intronic_nc": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 1.988081181050347,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.8411214953271028,
+      "thr_2pct_fpr": 1.816810765863465,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8504672897196262
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.714536964894341,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.7476635514018691,
+      "thr_2pct_fpr": 0.4972034096727834,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.794392523364486
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.5536690354357229,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.7663551401869159,
+      "thr_2pct_fpr": 0.36158853769402366,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8785046728971962
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 5.078125000001,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.8130841121495327,
+      "thr_2pct_fpr": 4.527343750001,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8317757009345794
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.03040814399819238,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.2616822429906542,
+      "thr_2pct_fpr": 0.027582406998680663,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.2897196261682243
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 23.864250415171234,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.7383177570093458,
+      "thr_2pct_fpr": 23.002545235400323,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.7850467289719626
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.5024271607408987,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.8317757009345794,
+      "thr_2pct_fpr": 0.4031029641638265,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8598130841121495
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.6076928973207937,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.7102803738317757,
+      "thr_2pct_fpr": 0.4923669397840963,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8317757009345794
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.509451150895165,
+      "emp_fpr_1pct": 0.007142857142857143,
+      "rec_1pct_fpr": 0.6822429906542056,
+      "thr_2pct_fpr": 0.4547794759283529,
+      "emp_fpr_2pct": 0.014285714285714285,
+      "rec_2pct_fpr": 0.8411214953271028
+    }
+  },
+  "MaveDB_SGE_synonymous": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 1.3010092318068014,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.8181818181818182,
+      "thr_2pct_fpr": 1.1237250328073967,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.8181818181818182
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.5339670181284414,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.45454545454545453,
+      "thr_2pct_fpr": 0.11424495279888972,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.7272727272727273
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.29282346367935996,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.7272727272727273,
+      "thr_2pct_fpr": 0.2201748788366781,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.8181818181818182
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 4.523437500001,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.8181818181818182,
+      "thr_2pct_fpr": 3.613281250001,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.8181818181818182
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.023576974869774413,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.0,
+      "thr_2pct_fpr": 0.020281314850853514,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.0
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 24.12702778204105,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.45454545454545453,
+      "thr_2pct_fpr": 22.283176867894603,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.45454545454545453
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.4019995927820669,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.6363636363636364,
+      "thr_2pct_fpr": 0.3132410943518148,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.7272727272727273
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.6531948447237478,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.2727272727272727,
+      "thr_2pct_fpr": 0.49364680051903587,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.5454545454545454
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.42531338334183555,
+      "emp_fpr_1pct": 0.007633587786259542,
+      "rec_1pct_fpr": 0.5454545454545454,
+      "thr_2pct_fpr": 0.40961909294228416,
+      "emp_fpr_2pct": 0.015267175572519083,
+      "rec_2pct_fpr": 0.6363636363636364
+    }
+  },
+  "ClinVar_ALL_SPLICING_NC": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 0.6074368119249807,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.9102040816326531,
+      "thr_2pct_fpr": 0.4131537735472188,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9387755102040817
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.07390133291582926,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.9020408163265307,
+      "thr_2pct_fpr": 0.06082051992516382,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9102040816326531
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.12748543918232783,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.8204081632653061,
+      "thr_2pct_fpr": 0.08839616179566248,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.8857142857142857
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 2.718750000001,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.8367346938775511,
+      "thr_2pct_fpr": 1.391601562501,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9224489795918367
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.030953526497887206,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.19591836734693877,
+      "thr_2pct_fpr": 0.013275861741112305,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.45714285714285713
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 20.972425419996743,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.889795918367347,
+      "thr_2pct_fpr": 20.091986533549797,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.8979591836734694
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.20551729202370508,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.9387755102040817,
+      "thr_2pct_fpr": 0.18105369806389673,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9387755102040817
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.2672222256670461,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.9183673469387755,
+      "thr_2pct_fpr": 0.21507877111534937,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9428571428571428
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.2506476044664846,
+      "emp_fpr_1pct": 0.009615384615384616,
+      "rec_1pct_fpr": 0.9183673469387755,
+      "thr_2pct_fpr": 0.18657641112904413,
+      "emp_fpr_2pct": 0.019230769230769232,
+      "rec_2pct_fpr": 0.9387755102040817
+    }
+  },
+  "ClinVar_deep_intronic": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 0.3751597817997203,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.8378378378378378,
+      "thr_2pct_fpr": 0.15191022753815517,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8648648648648649
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.06511588394741877,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.8513513513513513,
+      "thr_2pct_fpr": 0.023539960385368895,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8918918918918919
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.0743178129206167,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.7837837837837838,
+      "thr_2pct_fpr": 0.030656278134392333,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8513513513513513
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 1.505859375001,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.8108108108108109,
+      "thr_2pct_fpr": 0.656738281251,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8378378378378378
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.009436368943260743,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.35135135135135137,
+      "thr_2pct_fpr": 0.006712913514183594,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.4864864864864865
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 17.396475574664404,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.7702702702702703,
+      "thr_2pct_fpr": 17.15491827621661,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.7702702702702703
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.18220436573128565,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.8648648648648649,
+      "thr_2pct_fpr": 0.10965874791245325,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9594594594594594
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.2904909253130422,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.8378378378378378,
+      "thr_2pct_fpr": 0.16778594255547388,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8918918918918919
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.15554805100064142,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.9324324324324325,
+      "thr_2pct_fpr": 0.14674358069996699,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9324324324324325
+    }
+  },
+  "ClinVar_ext_splice_intr": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 1.6245583206425178,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.76,
+      "thr_2pct_fpr": 0.5160314321527945,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.98
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.4205103814611898,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.71,
+      "thr_2pct_fpr": 0.07390133291582926,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.94
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.12748543918232783,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.87,
+      "thr_2pct_fpr": 0.09299778938393458,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.93
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 4.871093750001,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.7,
+      "thr_2pct_fpr": 1.993164062501,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.94
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.014635324479149414,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.46,
+      "thr_2pct_fpr": 0.010657310486839844,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.59
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 22.402195861970693,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.95,
+      "thr_2pct_fpr": 18.471295518207416,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.97
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.4360060393820272,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.93,
+      "thr_2pct_fpr": 0.18105369806389673,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.97
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.25904369354348045,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.96,
+      "thr_2pct_fpr": 0.21255820989708765,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.98
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.3307133317003713,
+      "emp_fpr_1pct": 0.006666666666666667,
+      "rec_1pct_fpr": 0.97,
+      "thr_2pct_fpr": 0.21583151817421778,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.97
+    }
+  },
+  "ClinVar_ext_splice_syn": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 0.6074368119249807,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9491525423728814,
+      "thr_2pct_fpr": 0.5729925751696096,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9491525423728814
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.05260312557320459,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9322033898305084,
+      "thr_2pct_fpr": 0.05163925886254175,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9322033898305084
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.10274171829323633,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9152542372881356,
+      "thr_2pct_fpr": 0.0942058563242422,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9491525423728814
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 2.718750000001,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.8305084745762712,
+      "thr_2pct_fpr": 2.462890625001,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.8813559322033898
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.03240108490090234,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.288135593220339,
+      "thr_2pct_fpr": 0.014048337937401368,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.6610169491525424
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 20.670576647563518,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 1.0,
+      "thr_2pct_fpr": 19.749298332795142,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 1.0
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.20551729202370508,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9830508474576272,
+      "thr_2pct_fpr": 0.19167329371075495,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9830508474576272
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.34524297714333396,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9152542372881356,
+      "thr_2pct_fpr": 0.2672222256670461,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9491525423728814
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.2506476044664846,
+      "emp_fpr_1pct": 0.01,
+      "rec_1pct_fpr": 0.9322033898305084,
+      "thr_2pct_fpr": 0.22174541652302607,
+      "emp_fpr_2pct": 0.02,
+      "rec_2pct_fpr": 0.9491525423728814
+    }
+  },
+  "ClinVar_syn_interior": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 0.4131537735472188,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.9166666666666666,
+      "thr_2pct_fpr": 0.36671737432579854,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.9166666666666666
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.05715668201546533,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.75,
+      "thr_2pct_fpr": 0.047238290310906005,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.75
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.1521632969389425,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.8333333333333334,
+      "thr_2pct_fpr": 0.15150490403275355,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.8333333333333334
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 1.045898437501,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.9166666666666666,
+      "thr_2pct_fpr": 1.022460937501,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.9166666666666666
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.030953526497887206,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.08333333333333333,
+      "thr_2pct_fpr": 0.022817015648888182,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.08333333333333333
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 20.978712123588917,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.9166666666666666,
+      "thr_2pct_fpr": 20.972425419996743,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.9166666666666666
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.15635380148987635,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.9166666666666666,
+      "thr_2pct_fpr": 0.12345463782648905,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.9166666666666666
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.16739517450432642,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.8333333333333334,
+      "thr_2pct_fpr": 0.15909388661484583,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.9166666666666666
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.20796240866284235,
+      "emp_fpr_1pct": 0.008333333333333333,
+      "rec_1pct_fpr": 0.75,
+      "thr_2pct_fpr": 0.14759990573029383,
+      "emp_fpr_2pct": 0.016666666666666666,
+      "rec_2pct_fpr": 0.8333333333333334
+    }
+  },
+  "ClinVar_utr_promoter": {
+    "AG2_merged_splice": {
+      "thr_1pct_fpr": 0.31831958070497374,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.0,
+      "thr_2pct_fpr": 0.27574236691098075,
+      "emp_fpr_2pct": 0.013888888888888888,
+      "rec_2pct_fpr": 0.0
+    },
+    "AG2_splice_sites": {
+      "thr_1pct_fpr": 0.06353054940800532,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.14285714285714285,
+      "thr_2pct_fpr": 0.05287998914818628,
+      "emp_fpr_2pct": 0.013888888888888888,
+      "rec_2pct_fpr": 0.14285714285714285
+    },
+    "AG2_splice_usage": {
+      "thr_1pct_fpr": 0.08783075213532313,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.0,
+      "thr_2pct_fpr": 0.07034054398636683,
+      "emp_fpr_2pct": 0.013888888888888888,
+      "rec_2pct_fpr": 0.0
+    },
+    "AG2_splice_junctions": {
+      "thr_1pct_fpr": 1.177734375001,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.0,
+      "thr_2pct_fpr": 0.735351562501,
+      "emp_fpr_2pct": 0.013888888888888888,
+      "rec_2pct_fpr": 0.0
+    },
+    "AG2_rna_seq_abs": {
+      "thr_1pct_fpr": 0.3267366290102468,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.2222222222222222,
+      "thr_2pct_fpr": 0.1621236801157461,
+      "emp_fpr_2pct": 0.0125,
+      "rec_2pct_fpr": 0.2222222222222222
+    },
+    "Atlas_AVI_phred": {
+      "thr_1pct_fpr": 26.222800630924596,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.3333333333333333,
+      "thr_2pct_fpr": 23.642680891701506,
+      "emp_fpr_2pct": 0.0125,
+      "rec_2pct_fpr": 0.7777777777777778
+    },
+    "Atlas_AVI_fi_splice": {
+      "thr_1pct_fpr": 0.1981475055227743,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.2222222222222222,
+      "thr_2pct_fpr": 0.12482788413863047,
+      "emp_fpr_2pct": 0.0125,
+      "rec_2pct_fpr": 0.2222222222222222
+    },
+    "SpliceAI_DS_max": {
+      "thr_1pct_fpr": 0.29568293690781455,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.2222222222222222,
+      "thr_2pct_fpr": 0.24307043850521906,
+      "emp_fpr_2pct": 0.0125,
+      "rec_2pct_fpr": 0.2222222222222222
+    },
+    "Pangolin_DS_max": {
+      "thr_1pct_fpr": 0.29804244637589317,
+      "emp_fpr_1pct": 0.0,
+      "rec_1pct_fpr": 0.2222222222222222,
+      "thr_2pct_fpr": 0.19298310577969416,
+      "emp_fpr_2pct": 0.0125,
+      "rec_2pct_fpr": 0.2222222222222222
+    }
+  }
+}

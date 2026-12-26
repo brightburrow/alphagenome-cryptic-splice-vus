@@ -1,0 +1,5 @@
+GTEx Portal API V2 Terms of Use & Data Usage Notice
+Terms: https://gtexportal.org/home/license
+API Docs: https://gtexportal.org/home/documentationPage#gtexApi
+User notified in final report.
+Timestamp (UTC): 2026-12-26T20:10:45Z

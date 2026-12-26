@@ -1,0 +1,228 @@
+condition	biosample_type	biosample_name	rna_seq	splice_sites	splice_site_usage	splice_junctions
+CL:0000047	primary_cell	neural stem cell	observed	observed	observed	observed
+CL:0000100	in_vitro_differentiated_cells	motor neuron	observed	observed	observed	observed
+CL:0000134	primary_cell	mesenchymal stem cell	observed	observed	observed	observed
+CL:0000182	primary_cell	hepatocyte	observed	observed	observed	observed
+CL:0000187	primary_cell	muscle cell	observed	observed	observed	observed
+CL:0000192	primary_cell	smooth muscle cell	observed	observed	observed	observed
+CL:0000221	primary_cell	ectodermal cell	observed	observed	observed	observed
+CL:0000222	primary_cell	mesodermal cell	observed	observed	observed	observed
+CL:0000223	primary_cell	endodermal cell	observed	observed	observed	observed
+CL:0000351	primary_cell	trophoblast cell	observed	observed	observed	observed
+CL:0000650	primary_cell	mesangial cell	observed	observed	observed	observed
+CL:0000746	primary_cell	cardiac muscle cell	observed	observed	observed	observed
+CL:0000837	primary_cell	hematopoietic multipotent progenitor cell	observed	observed	observed	observed
+CL:0002188	primary_cell	glomerular endothelial cell	observed	observed	observed	observed
+CL:0002319	primary_cell	neural cell	observed	observed	observed	observed
+CL:0002372	primary_cell	myotube	observed	observed	observed	observed
+CL:0002518	primary_cell	kidney epithelial cell	observed	observed	observed	observed
+CL:0010003	primary_cell	epithelial cell of alveolus of lung	observed	observed	observed	observed
+CL:0011020	primary_cell	neural progenitor cell	observed	observed	observed	observed
+CL:2000068	primary_cell	pericardium fibroblast	observed	observed	observed	observed
+EFO:0000572	cell_line	lymphoblastoid cell line	observed	observed	observed	observed
+EFO:0001086	cell_line	A549	observed	observed	observed	observed
+EFO:0001187	cell_line	HepG2	observed	observed	observed	observed
+EFO:0001193	cell_line	HT-29	observed	observed	observed	observed
+EFO:0001196	cell_line	IMR-90	observed	observed	observed	observed
+EFO:0001203	cell_line	MCF-7	observed	observed	observed	observed
+EFO:0002009	cell_line	fibroblast derived cell line	observed	observed	observed	observed
+EFO:0002059	cell_line	HT1080	observed	observed	observed	observed
+EFO:0002067	cell_line	K562	observed	observed	observed	observed
+EFO:0002074	cell_line	PC-3	observed	observed	observed	observed
+EFO:0002101	cell_line	A172	observed	observed	observed	observed
+EFO:0002103	cell_line	A375	observed	observed	observed	observed
+EFO:0002150	cell_line	Caki2	observed	observed	observed	observed
+EFO:0002179	cell_line	G401	observed	observed	observed	observed
+EFO:0002184	cell_line	H4	observed	observed	observed	observed
+EFO:0002234	cell_line	MG63	observed	observed	observed	observed
+EFO:0002330	cell_line	SJSA1	observed	observed	observed	observed
+EFO:0002779	cell_line	BJ	observed	observed	observed	observed
+EFO:0002784	cell_line	GM12878	observed	observed	observed	observed
+EFO:0002785	cell_line	GM12891	observed	observed	observed	observed
+EFO:0002786	cell_line	GM12892	observed	observed	observed	observed
+EFO:0002791	cell_line	HeLa-S3	observed	observed	observed	observed
+EFO:0002824	cell_line	HCT116	observed	observed	observed	observed
+EFO:0003042	cell_line	H1-hESC	observed	observed	observed	observed
+EFO:0003044	cell_line	NCI-H460	observed	observed	observed	observed
+EFO:0003072	cell_line	SK-N-SH	observed	observed	observed	observed
+EFO:0005697	cell_line	M059J	observed	observed	observed	observed
+EFO:0005698	cell_line	Daoy	observed	observed	observed	observed
+EFO:0005712	cell_line	RPMI-7951	observed	observed	observed	observed
+EFO:0005714	cell_line	LHCN-M2	observed	observed	observed	observed
+EFO:0005719	cell_line	Karpas 422	observed	observed	observed	observed
+EFO:0005720	cell_line	SK-MEL-5	observed	observed	observed	observed
+EFO:0005722	cell_line	SJCRH30	observed	observed	observed	observed
+EFO:0005723	cell_line	GM23248	observed	observed	observed	observed
+EFO:0005904	cell_line	H7-hESC	observed	observed	observed	observed
+EFO:0006270	cell_line	AG04450	observed	observed	observed	observed
+EFO:0006711	cell_line	OCI-LY7	observed	observed	observed	observed
+EFO:0007089	cell_line	HUES64	observed	observed	observed	observed
+EFO:0007950	cell_line	GM23338	observed	observed	observed	observed
+EFO:0009747	cell_line	GM25256	observed	observed	observed	observed
+EFO:0030018	cell_line	BLaER1	observed	observed	observed	observed
+NTR:0000427	unspecified	neurosphere	observed	observed	observed	observed
+NTR:0000856	unspecified	mesendoderm	observed	observed	observed	observed
+NTR:0003013	unspecified	placental basal plate	observed	observed	observed	observed
+UBERON:0000007	tissue	pituitary gland	observed	observed	observed	observed
+UBERON:0000016	tissue	endocrine pancreas	observed	observed	observed	observed
+UBERON:0000019	tissue	camera-type eye	observed	observed	observed	observed
+UBERON:0000081	tissue	metanephros	observed	observed	observed	observed
+UBERON:0000088	tissue	trophoblast	observed	observed	observed	observed
+UBERON:0000178_CL:0000084	primary_cell	blood T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000236	primary_cell	blood B cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000623	primary_cell	blood natural killer cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000624	primary_cell	blood CD4-positive, alpha-beta T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000625	primary_cell	blood CD8-positive, alpha-beta T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000788	primary_cell	blood naive B cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000792	primary_cell	blood CD4-positive, CD25-positive, alpha-beta regulatory T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000823	primary_cell	blood immature natural killer cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000842	primary_cell	blood mononuclear cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000895	primary_cell	blood naive thymus-derived CD4-positive, alpha-beta T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000897	primary_cell	blood CD4-positive, alpha-beta memory T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000900	primary_cell	blood naive thymus-derived CD8-positive, alpha-beta T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0000909	primary_cell	blood CD8-positive, alpha-beta memory T cell	observed	observed	observed	observed
+UBERON:0000178_CL:0001053	primary_cell	blood IgD-negative memory B cell	observed	observed	observed	observed
+UBERON:0000178_CL:0001054	primary_cell	blood CD14-positive monocyte	observed	observed	observed	observed
+UBERON:0000178_CL:2000001	primary_cell	peripheral blood mononuclear cell	observed	observed	observed	observed
+UBERON:0000305	tissue	amnion	observed	observed	observed	observed
+UBERON:0000310_CL:0002324	primary_cell	breast myoepithelial cell	observed	observed	observed	observed
+UBERON:0000310_CL:2000071	primary_cell	breast mammary microvascular endothelial cell	observed	observed	observed	observed
+UBERON:0000458	tissue	endocervix	observed	observed	observed	observed
+UBERON:0000473	tissue	testis	observed	observed	observed	observed
+UBERON:0000945	tissue	stomach	observed	observed	observed	observed
+UBERON:0000947	tissue	aorta	observed	observed	observed	observed
+UBERON:0000947_CL:0002539	primary_cell	aorta aortic smooth muscle cell	observed	observed	observed	observed
+UBERON:0000947_CL:0002545	primary_cell	thoracic aorta endothelial cell	observed	observed	observed	observed
+UBERON:0000947_CL:0002547	primary_cell	aorta fibroblast of the aortic adventitia	observed	observed	observed	observed
+UBERON:0000948	tissue	heart	observed	observed	observed	observed
+UBERON:0000948_CL:0002098	primary_cell	heart regular cardiac myocyte	observed	observed	observed	observed
+UBERON:0000948_CL:2000066	primary_cell	heart cardiac ventricle fibroblast	observed	observed	observed	observed
+UBERON:0000948_CL:2000067	primary_cell	heart cardiac atrium fibroblast	observed	observed	observed	observed
+UBERON:0000955	tissue	brain	observed	observed	observed	observed
+UBERON:0000955_CL:0000127	primary_cell	brain astrocyte	observed	observed	observed	observed
+UBERON:0000989_CL:2000007	primary_cell	articular chondrocyte of knee joint	observed	observed	observed	observed
+UBERON:0000992	tissue	ovary	observed	observed	observed	observed
+UBERON:0000995	tissue	uterus	observed	observed	observed	observed
+UBERON:0000995_CL:0002366	primary_cell	uterus myometrial cell	observed	observed	observed	observed
+UBERON:0000995_CL:0002601	primary_cell	uterus uterine smooth muscle cell	observed	observed	observed	observed
+UBERON:0000996	tissue	vagina	observed	observed	observed	observed
+UBERON:0001003_CL:0000312	primary_cell	skin epidermis keratinocyte	observed	observed	observed	observed
+UBERON:0001013	tissue	adipose tissue	observed	observed	observed	observed
+UBERON:0001043	tissue	esophagus	observed	observed	observed	observed
+UBERON:0001114	tissue	right lobe of liver	observed	observed	observed	observed
+UBERON:0001134	tissue	skeletal muscle tissue	observed	observed	observed	observed
+UBERON:0001134_CL:0000515	primary_cell	skeletal muscle tissue skeletal muscle myoblast	observed	observed	observed	observed
+UBERON:0001134_CL:0000594	primary_cell	skeletal muscle tissue skeletal muscle satellite cell	observed	observed	observed	observed
+UBERON:0001150	tissue	body of pancreas	observed	observed	observed	observed
+UBERON:0001157	tissue	transverse colon	observed	observed	observed	observed
+UBERON:0001159	tissue	sigmoid colon	observed	observed	observed	observed
+UBERON:0001211	tissue	Peyer's patch	observed	observed	observed	observed
+UBERON:0001225	tissue	cortex of kidney	observed	observed	observed	observed
+UBERON:0001255	tissue	urinary bladder	observed	observed	observed	observed
+UBERON:0001255_CL:0002597	primary_cell	urinary bladder smooth muscle cell	observed	observed	observed	observed
+UBERON:0001255_CL:2000040	primary_cell	urinary bladder microvascular endothelial cell	observed	observed	observed	observed
+UBERON:0001264	tissue	pancreas	observed	observed	observed	observed
+UBERON:0001293	tissue	outer medulla of kidney	observed	observed	observed	observed
+UBERON:0001323	tissue	tibial nerve	observed	observed	observed	observed
+UBERON:0001383	tissue	muscle of leg	observed	observed	observed	observed
+UBERON:0001496	tissue	ascending aorta	observed	observed	observed	observed
+UBERON:0001499	tissue	muscle of arm	observed	observed	observed	observed
+UBERON:0001515	tissue	thoracic aorta	observed	observed	observed	observed
+UBERON:0001621	tissue	coronary artery	observed	observed	observed	observed
+UBERON:0001638_CL:0002543	primary_cell	vein endothelial cell	observed	observed	observed	observed
+UBERON:0001723	tissue	tongue	observed	observed	observed	observed
+UBERON:0001774	tissue	skeletal muscle of trunk	observed	observed	observed	observed
+UBERON:0001870	tissue	frontal cortex	observed	observed	observed	observed
+UBERON:0001871	tissue	temporal lobe	observed	observed	observed	observed
+UBERON:0001872	tissue	parietal lobe	observed	observed	observed	observed
+UBERON:0001873	tissue	caudate nucleus	observed	observed	observed	observed
+UBERON:0001874	tissue	putamen	observed	observed	observed	observed
+UBERON:0001876	tissue	amygdala	observed	observed	observed	observed
+UBERON:0001882	tissue	nucleus accumbens	observed	observed	observed	observed
+UBERON:0001894	tissue	diencephalon	observed	observed	observed	observed
+UBERON:0001898	tissue	hypothalamus	observed	observed	observed	observed
+UBERON:0001911_CL:0002326	primary_cell	mammary gland luminal epithelial cell	observed	observed	observed	observed
+UBERON:0001911_CL:0002327	primary_cell	mammary gland mammary gland epithelial cell	observed	observed	observed	observed
+UBERON:0001911_CL:0002451	primary_cell	mammary gland mammary stem cell	observed	observed	observed	observed
+UBERON:0001954	tissue	Ammon's horn	observed	observed	observed	observed
+UBERON:0001987	tissue	placenta	observed	observed	observed	observed
+UBERON:0001987_CL:0002558	primary_cell	placenta fibroblast of villous mesenchyme	observed	observed	observed	observed
+UBERON:0001987_CL:0002577	primary_cell	placental epithelial cell	observed	observed	observed	observed
+UBERON:0001987_CL:2000078	primary_cell	placental pericyte	observed	observed	observed	observed
+UBERON:0002021	tissue	occipital lobe	observed	observed	observed	observed
+UBERON:0002037	tissue	cerebellum	observed	observed	observed	observed
+UBERON:0002038	tissue	substantia nigra	observed	observed	observed	observed
+UBERON:0002046	tissue	thyroid gland	observed	observed	observed	observed
+UBERON:0002048	tissue	lung	observed	observed	observed	observed
+UBERON:0002048_CL:0002553	primary_cell	lung fibroblast of lung	observed	observed	observed	observed
+UBERON:0002048_CL:0002591	primary_cell	lung smooth muscle cell of the pulmonary artery	observed	observed	observed	observed
+UBERON:0002048_CL:1001568	primary_cell	lung pulmonary artery endothelial cell	observed	observed	observed	observed
+UBERON:0002048_CL:2000016	primary_cell	lung microvascular endothelial cell	observed	observed	observed	observed
+UBERON:0002048_CL:2000093	primary_cell	lung bronchus fibroblast	observed	observed	observed	observed
+UBERON:0002073_CL:0000346	primary_cell	hair follicle dermal papilla cell	observed	observed	observed	observed
+UBERON:0002078	tissue	right cardiac atrium	observed	observed	observed	observed
+UBERON:0002080	tissue	heart right ventricle	observed	observed	observed	observed
+UBERON:0002084	tissue	heart left ventricle	observed	observed	observed	observed
+UBERON:0002097	tissue	skin of body	observed	observed	observed	observed
+UBERON:0002097_CL:0002551	primary_cell	skin of body fibroblast of dermis	observed	observed	observed	observed
+UBERON:0002097_CL:1000458	primary_cell	skin of body melanocyte of skin	observed	observed	observed	observed
+UBERON:0002097_CL:1001606	primary_cell	skin of body foreskin keratinocyte	observed	observed	observed	observed
+UBERON:0002097_CL:1001608	primary_cell	skin of body foreskin fibroblast	observed	observed	observed	observed
+UBERON:0002097_CL:2000010	primary_cell	skin of body dermis blood vessel endothelial cell	observed	observed	observed	observed
+UBERON:0002097_CL:2000011	primary_cell	skin of body dermis lymphatic vessel endothelial cell	observed	observed	observed	observed
+UBERON:0002097_CL:2000041	primary_cell	skin of body dermis microvascular lymphatic vessel endothelial cell	observed	observed	observed	observed
+UBERON:0002097_CL:2000045	primary_cell	skin of body foreskin melanocyte	observed	observed	observed	observed
+UBERON:0002097_CL:2000092	primary_cell	skin of body hair follicular keratinocyte	observed	observed	observed	observed
+UBERON:0002106	tissue	spleen	observed	observed	observed	observed
+UBERON:0002107	tissue	liver	observed	observed	observed	observed
+UBERON:0002108	tissue	small intestine	observed	observed	observed	observed
+UBERON:0002113	tissue	kidney	observed	observed	observed	observed
+UBERON:0002113_CL:0002306	primary_cell	kidney epithelial cell of proximal tubule	observed	observed	observed	observed
+UBERON:0002113_CL:0002584	primary_cell	kidney renal cortical epithelial cell	observed	observed	observed	observed
+UBERON:0002185_CL:0002328	primary_cell	bronchus bronchial epithelial cell	observed	observed	observed	observed
+UBERON:0002185_CL:0002598	primary_cell	bronchus bronchial smooth muscle cell	observed	observed	observed	observed
+UBERON:0002188_CL:0002368	primary_cell	respiratory bronchiole respiratory epithelial cell	observed	observed	observed	observed
+UBERON:0002190	tissue	subcutaneous adipose tissue	observed	observed	observed	observed
+UBERON:0002190_CL:0002570	primary_cell	subcutaneous adipose tissue mesenchymal stem cell	observed	observed	observed	observed
+UBERON:0002190_CL:0002583	primary_cell	subcutaneous adipose tissue subcutaneous preadipocyte	observed	observed	observed	observed
+UBERON:0002240	tissue	spinal cord	observed	observed	observed	observed
+UBERON:0002245	tissue	cerebellar hemisphere	observed	observed	observed	observed
+UBERON:0002257_CL:0002592	primary_cell	smooth muscle cell of the coronary artery	observed	observed	observed	observed
+UBERON:0002257_CL:2000018	primary_cell	endothelial cell of coronary artery	observed	observed	observed	observed
+UBERON:0002331	tissue	umbilical cord	observed	observed	observed	observed
+UBERON:0002331_CL:0002568	primary_cell	umbilical cord mesenchymal stem cell of Wharton's jelly	observed	observed	observed	observed
+UBERON:0002331_CL:0002594	primary_cell	umbilical cord smooth muscle cell of the umbilical artery	observed	observed	observed	observed
+UBERON:0002331_CL:0002618	primary_cell	umbilical cord endothelial cell of umbilical vein	observed	observed	observed	observed
+UBERON:0002331_CL:0010002	primary_cell	umbilical cord epithelial cell of umbilical artery	observed	observed	observed	observed
+UBERON:0002367	tissue	prostate gland	observed	observed	observed	observed
+UBERON:0002369	tissue	adrenal gland	observed	observed	observed	observed
+UBERON:0002370	tissue	thymus	observed	observed	observed	observed
+UBERON:0002371_CL:0001059	primary_cell	bone marrow common myeloid progenitor, CD34-positive	observed	observed	observed	observed
+UBERON:0002371_CL:0002540	primary_cell	bone marrow mesenchymal stem cell	observed	observed	observed	observed
+UBERON:0002481_CL:0000062	primary_cell	bone tissue osteoblast	observed	observed	observed	observed
+UBERON:0003124	tissue	chorion membrane	observed	observed	observed	observed
+UBERON:0003126_CL:0000307	primary_cell	tracheal epithelial cell	observed	observed	observed	observed
+UBERON:0003126_CL:0002600	primary_cell	trachea smooth muscle cell of trachea	observed	observed	observed	observed
+UBERON:0003889	tissue	fallopian tube	observed	observed	observed	observed
+UBERON:0004264	tissue	lower leg skin	observed	observed	observed	observed
+UBERON:0004550	tissue	gastroesophageal sphincter	observed	observed	observed	observed
+UBERON:0004648	tissue	esophagus muscularis mucosa	observed	observed	observed	observed
+UBERON:0005384_CL:2000094	primary_cell	nasal cavity respiratory epithelial cell	observed	observed	observed	observed
+UBERON:0006330	tissue	anterior lingual gland	observed	observed	observed	observed
+UBERON:0006469	tissue	C1 segment of cervical spinal cord	observed	observed	observed	observed
+UBERON:0006566	tissue	left ventricle myocardium	observed	observed	observed	observed
+UBERON:0006631	tissue	right atrium auricular region	observed	observed	observed	observed
+UBERON:0006920	tissue	esophagus squamous epithelium	observed	observed	observed	observed
+UBERON:0007106	tissue	chorionic villus	observed	observed	observed	observed
+UBERON:0007610	tissue	tibial artery	observed	observed	observed	observed
+UBERON:0008367	tissue	breast epithelium	observed	observed	observed	observed
+UBERON:0008450	tissue	psoas muscle	observed	observed	observed	observed
+UBERON:0008952	tissue	upper lobe of left lung	observed	observed	observed	observed
+UBERON:0009834	tissue	dorsolateral prefrontal cortex	observed	observed	observed	observed
+UBERON:0009835	tissue	anterior cingulate cortex	observed	observed	observed	observed
+UBERON:0010414	tissue	omental fat pad	observed	observed	observed	observed
+UBERON:0011907	tissue	gastrocnemius medialis	observed	observed	observed	observed
+UBERON:0012249	tissue	ectocervix	observed	observed	observed	observed
+UBERON:0013756	tissue	venous blood	observed	observed	observed	observed
+UBERON:0036149	tissue	suprapubic skin	observed	observed	observed	observed
+UBERON:1000010	tissue	mole	observed	observed	observed	observed

@@ -1,0 +1,29 @@
+{
+  "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+  "last_modified": "Mon, 21 Dec 2026 14:04:30 GMT",
+  "gz_sha256": "7b4da8d74cd17ae08ea0d03d145b98116afdb540c48df309022e7392c58fe9b2",
+  "total_lines_scanned": 9370836,
+  "matched_grch38_rows": 181782,
+  "per_gene_counts": {
+    "BRCA2": 21864,
+    "ATM": 19645,
+    "NF1": 17672,
+    "APC": 17262,
+    "BRCA1": 15633,
+    "DMD": 10805,
+    "MSH6": 10612,
+    "USH2A": 10099,
+    "MSH2": 8266,
+    "PALB2": 6842,
+    "MLH1": 6373,
+    "CFTR": 6294,
+    "PMS2": 6131,
+    "SCN1A": 5354,
+    "ABCA4": 5011,
+    "RB1": 4751,
+    "TP53": 3970,
+    "VHL": 2169,
+    "SYNGAP1": 1964,
+    "MFSD8": 1065
+  }
+}

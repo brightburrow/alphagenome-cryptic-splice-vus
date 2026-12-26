@@ -1,11 +1,13 @@
 cff-version: 1.2.0
 title: "Calibrated AlphaGenome 2 Prioritization of 21 Never-Assayed Cryptic-Splice and ASO-Amenable Pseudoexon VUS Across 20 Actionable Rare Disease and Hereditary Cancer Genes"
-message: "If you use these calibration benchmarks, prioritized variants, or bench-ready validation specifications, please cite this work."
+message: "If you use these calibration benchmarks, prioritized variants, or bench-ready validation specifications, please cite this work using the Zenodo Concept DOI below."
 type: dataset
 authors:
   - name: "BrightBurrow Labs"
     website: "https://brightburrowlabs.com"
     email: "research@brightburrowlabs.com"
+doi: "10.5281/zenodo.25668296"
+repository-code: "https://github.com/brightburrow/alphagenome-cryptic-splice-vus"
 url: "https://brightburrowlabs.com"
 license: MIT
 date-released: "2026-12-26"

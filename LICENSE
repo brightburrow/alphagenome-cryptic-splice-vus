@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 BrightBurrow Labs (https://brightburrowlabs.com)
+Copyright (c) 2026 BrightBurrow Labs
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-NOTICE ON THIRD-PARTY MODEL OUTPUTS AND DATABASES:
-Code authored by BrightBurrow Labs in this repository is licensed under the MIT
-License above. Derived AlphaGenome model predictions, AlphaGenome Atlas Variant
-Impact (AVI) scores, and third-party public database annotations included in
-data/ remain subject to their respective upstream terms of use (notably
-non-commercial research use only for AlphaGenome outputs). See
-THIRD_PARTY_NOTICES.md for full attribution and usage restrictions.
